@@ -7,8 +7,8 @@ Após aceitar a solicitação o receptor e o mutuante recebem a localização um
 
 ## [ Ideias ]
 
- Mais caro quanto mais demorar o processo de carregamento do celular.
+ Mais caro quanto mais demorar o processo de carregamento do celular;
 
- Botão para autenticação de encontro e termino de encontro.
+ Botão para autenticação de encontro e termino de encontro;
 
  Gerar um alerta de segurança caso o solicitante e o mutuante se afastem após se encontrarem.
