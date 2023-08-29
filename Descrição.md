@@ -1,4 +1,4 @@
-## ***Rascunho***
+## ***Missão***
 
 ㅤNossa empresa oferece um serviço de empréstimo a curto prazo de carregadores aplicado por empregados autômatos, ou seja qualquer um que utilizar o aplicativo pode ser um mutuante, participando ativamente cedendo seu carregador e ganhar dinheiro com isso. Nada impede o usuário utilizar o aplicativo apenas como receptor ou até mesmo um receptor e um mutuante ao mesmo tempo.
 
