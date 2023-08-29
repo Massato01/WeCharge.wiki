@@ -7,7 +7,7 @@ Após aceitar a solicitação o mutuante e o solicitante recebem a localização
 
 ## [ Ideias ]
 
- Mais caro quanto mais demorar a carga.
+ Mais caro quanto mais demorar o processo de carregamento do celular.
 
  Botão para autenticação de encontro e termino de encontro.
 
