@@ -7,7 +7,7 @@ Após aceitar a solicitação o receptor e o mutuante recebem a localização um
 
 ## [ Ideias ]
 
-* Mutuantes devem selecionar quais tipos de carregadores tem disponíveis para que sejam disparados solicitações específicas para o mesmo. 
+* Mutuantes devem selecionar quais tipos de carregadores tem disponíveis para que sejam disparados solicitações específicas para o mesmo;
 
 * Mais caro quanto mais demorar o processo de carregamento do celular;
 
