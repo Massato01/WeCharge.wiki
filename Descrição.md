@@ -7,8 +7,10 @@ Após aceitar a solicitação o receptor e o mutuante recebem a localização um
 
 ## [ Ideias ]
 
- Mais caro quanto mais demorar o processo de carregamento do celular;
+* Mutuantes devem selecionar quais tipos de carregadores tem disponíveis para que sejam disparados solicitações específicas para o mesmo. 
 
- Botão para autenticação de encontro e termino de encontro;
+* Mais caro quanto mais demorar o processo de carregamento do celular;
 
- Gerar um alerta de segurança caso o solicitante e o mutuante se afastem após se encontrarem.
+* Botão para autenticação de encontro e termino de encontro;
+
+* Gerar um alerta de segurança caso o solicitante e o mutuante se afastem após se encontrarem.
