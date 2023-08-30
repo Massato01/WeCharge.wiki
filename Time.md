@@ -8,7 +8,7 @@
 Estudante de Ciência da Computação e trabalha com dados.
 
 ## Gabriel Nunes Missima
-Escravo da FEI.
+Estudante de Ciência da Computação e participa de iniciação científica.
 
 ## Pajé
 Estudante de Ciência da Computação e trabalha com Gestão de TI e Segurança e Processos.
