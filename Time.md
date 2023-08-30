@@ -5,10 +5,10 @@
 > ### Graduandos em Ciência da Computação - FEI
 
 ## Carlos Massato Horibe Chinen
-japones
+Estudante de Ciência da Computação e trabalha com dados.
 
 ## Gabriel Nunes Missima
-japones maranhense
+Escravo da FEI.
 
 ## Pajé
-Bahia
+Estudante de Ciência da Computação e trabalha com Segurança e Processos.
