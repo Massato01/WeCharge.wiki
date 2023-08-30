@@ -1,4 +1,4 @@
-| <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/WhatsApp%20Image%202023-08-29%20at%2022.27.17.jpeg" width="250" height="250"> | <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/suco.jpeg" alt="Girl in a jacket" width="250" height="250"> |<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/paje.jpeg" alt="Girl in a jacket" width="250" height="250">|
+| <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/japones.jpeg" width="250" height="250"> | <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/suco.jpeg" alt="Girl in a jacket" width="250" height="250"> |<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/paje.jpeg" alt="Girl in a jacket" width="250" height="250">|
 |--------------|-------|-------|
 | Carlos Massato Horibe Chinen | Gabriel Nunes Missima | Matheus T. da Silva Arcanjo |
 | 22.221.010-6 | 22.221.040-3 | 22.221.020-5 |
