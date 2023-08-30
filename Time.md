@@ -11,4 +11,4 @@ Estudante de Ciência da Computação e trabalha com dados.
 Escravo da FEI.
 
 ## Pajé
-Estudante de Ciência da Computação e trabalha com Segurança e Processos.
+Estudante de Ciência da Computação e trabalha com Gestão de TI e Segurança e Processos.
