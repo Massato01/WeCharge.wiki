@@ -6,7 +6,7 @@
 Após aceitar a solicitação o receptor e o mutuante recebem a localização um do outro e os locais pré-definidos com totens para a utilização do carregador. Ao se encontrarem os indivíduos devem ficar perto um do outro enquanto o carregador está em posse do receptor. Ao final, o mutuante recebe o seu pagamento.
 
 ### Porque se estressar com pouca bateria?
-__Para não precisar passar o perrengue e estresse de ficar sem bateria, baixe o ***WeCharge*** na loja de aplicativos de sua preferência, se cadastrar e buscar o carregador mais próximo.__
+ㅤ__Para não precisar passar o perrengue e estresse de ficar sem bateria, baixe o ***WeCharge*** na loja de aplicativos de sua preferência, se cadastrar e buscar o carregador mais próximo.__
 
 ## ***Ideias***
 
