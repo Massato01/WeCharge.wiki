@@ -5,10 +5,10 @@
 > ### Graduandos em Ciência da Computação - FEI
 
 ## Carlos Massato Horibe Chinen
-Estudante de Ciência da Computação e trabalha com dados.
+Estudante de Ciência da Computação e trabalha com Dados.
 
 ## Gabriel Nunes Missima
-Estudante de Ciência da Computação e participa de iniciação científica.
+Estudante de Ciência da Computação e participa de Iniciação Científica.
 
 ## Matheus T. da Silva Arcanjo
 Estudante de Ciência da Computação e trabalha com Gestão de TI e Segurança e Processos.
