@@ -11,4 +11,4 @@ O cliente deseja se tornar um mutuante
 # Solicitação de carregador
 O cliente está com pouca bateria e precisa de um carregador
 
-![fluxo_solicitacao](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/58007f2d-5a08-4a54-a1cb-782d915f01e5)
+![solicitacao](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/f6eeb0f5-7907-4c90-b535-8e38c8b576a8)
