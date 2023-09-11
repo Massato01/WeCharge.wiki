@@ -26,4 +26,4 @@ O Cliente deseja cancelar a sua solicitação
 # Pesquisa de satisfação
 Avaliação do serviço
 
-![pesquisa drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/2faf623c-3b4b-4a4d-8aaf-8cba5ad4cbad)
+![pesquisa](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/24905b04-d720-415d-ac76-6141bdf82255)
