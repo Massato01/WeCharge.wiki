@@ -1,14 +1,29 @@
-# Cadastro do usuário
+# Cadastro de solicitante
 O cliente cria sua conta no aplicativo
 
-![fluxo_cadastro](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/3859b930-b836-4ac9-bbee-03cadee7925c)
+![cadastro_cliente drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/8c799c89-c265-4651-a6c4-d8ddc909beab)
 
-# Cadastro do mutuante
+# Cadastro de mutuante
 O cliente deseja se tornar um mutuante
 
-![fluxo_cadastro_mutuante](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/2d936d19-39f2-46f2-90c9-9b54dbaad40c)
+![cadastro_mutuante drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/138cfcb5-31a0-4234-bd2a-ca62ac2c9f95)
 
 # Solicitação de carregador
 O cliente está com pouca bateria e precisa de um carregador
 
-![solicitacao](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/f6eeb0f5-7907-4c90-b535-8e38c8b576a8)
+![solicitacao drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/3882d963-c929-4314-8f7d-2ee8cc84379b)
+
+# Empréstimo de carregador
+O solicitante e o mutuante se encontram
+
+![emprestimo drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/ebc6f81f-6dd7-403d-aa18-509536ed7c81)
+
+# Cacelamento da solicitação
+O Cliente deseja cancelar a sua solicitação
+
+![cancelamento drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/a6babd86-52d5-43b8-8b32-0918b6097791)
+
+# Pesquisa de satisfação
+Avaliação do serviço
+
+![pesquisa drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/2faf623c-3b4b-4a4d-8aaf-8cba5ad4cbad)
