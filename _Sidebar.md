@@ -5,6 +5,6 @@
 - 👥[Time](https://github.com/Massato01/ProjetoWeCharge/wiki/Time)
 ***
 - 📖[Lista de atividades](https://github.com/Massato01/ProjetoWeCharge/wiki/Atividades-de-neg%C3%B3cio)
-- ⚙️[Fluxo](https://github.com/Massato01/ProjetoWeCharge/wiki/Fluxos)
+- ⚙️[Diagrama](https://github.com/Massato01/ProjetoWeCharge/wiki/Fluxos)
 ***
 - 📱[Protótipos](https://github.com/Massato01/ProjetoWeCharge/wiki/Protótipos)
