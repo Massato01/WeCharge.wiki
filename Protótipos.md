@@ -20,3 +20,9 @@
 
 ### Gabriel
 ***
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Gabriel-1.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Gabriel-2.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Gabriel-4.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Gabriel-6.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Gabriel-7.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Gabriel-9.png" width="150" height="240">
