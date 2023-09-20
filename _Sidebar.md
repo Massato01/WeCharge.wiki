@@ -8,3 +8,6 @@
 - ⚙️ [Diagrama](https://github.com/Massato01/ProjetoWeCharge/wiki/Fluxos)
 ***
 - 📱 [Protótipos](https://github.com/Massato01/ProjetoWeCharge/wiki/Protótipos)
+***
+- 🗒️ [Casos de Uso](https://github.com/Massato01/WeCharge/wiki/Casos-de-Uso)
+- 📓 [Dicionário de Casos de Uso](https://github.com/Massato01/WeCharge/wiki/Dicionário-de-Casos-de-Uso)
