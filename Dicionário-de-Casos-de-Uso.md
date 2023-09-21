@@ -7,15 +7,15 @@
 ## Casos de Uso
 | Caso | Ator | Nome | Descrição |
 |------|------|------|-----------|
-| CSU 001 |Solicitante|Solicita um carregador|Qualquer coisa aqui dentro|
-| CSU 002 |Solicitante|Determina um tempo que terá posse do carregador|     |
-| CSU 003 |Mutuante   |Aceita emprestar o carregador|     |
-| CSU 004 |Solicitante|Realiza o pagamento|     |
-| CSU 005 |WeCharge   |Processa o pagamento|     |
-| CSU 006 |WeCharge   |Providencia um local de encontro|     |
-| CSU 007 |Solicitante/Mutuante|Se dirige ao local de encontro|     |
-| CSU 008 |Mutuante   |Aciona o timer|     |
-| CSU 009 |Solicitante|Utiliza o carregador até o final do timer|     |
-| CSU 010 |WeCharge   |Meu mano deis é envia o pagamento pelos serviços|     |
-| CSU 011 |Solicitante|O onzi vai ser avalia o mutuante|     |
-| CSU 012 |Mutuante   |O dozi vai ser avalia o solicitante|     |
+| CSU 001 | Solicitante | Solicita um carregador | O Solicitante faz o pede um carregador de um modelo específico |
+| CSU 002 | Solicitante | Determina um tempo para que tenha posse do carregador | O Solicitante determina quanto será o tempo de uso do empréstimo |
+| CSU 003 | Mutuante | Aceita realizar o empréstimo do carregador | O Mutuante é notificado se tiver em posse o carregador específico e avalia se emprestará o carregador |
+| CSU 004 | Solicitante | Realiza o pagamento pelo tempo pedido | O Solicitante realiza o pagamento mediante ao tempo de uso que especificou anteriormente |
+| CSU 005 | WeCharge | Processa o pagamento |A Empresa avalia e aceita o pagamento |
+| CSU 006 | WeCharge | Providencia um local de encontro | A Empresa envia o local de encontro mais próximo e viável para ambos os usuários |
+| CSU 007 | Solicitante/Mutuante | Se dirige ao local de encontro | Ambos os usuários se dirigem ao local determinado pela empresa |
+| CSU 008 | Mutuante | Aciona o timer | O Mutuante aciona o timer, função que será liberada quando ambos chegarem ao local destinado |
+| CSU 009 | Solicitante | Utiliza o carregador até o final do timer | O Solicitante fica com a posse do carregador até o timer acabar |
+| CSU 010 | WeCharge | Envia o pagamento pelos serviços | A Empresa envia o pagamento para o Mutuante ao fim do serviço |
+| CSU 011 | Solicitante | Avalia o Mutuante | O Solicitante avalia o Mutuante com base em seu comportamento e carisma |
+| CSU 012 | Mutuante | Avalia o Solicitante | O Mutuante avalia o Solicitante com base em seu comportamento e carisma |
