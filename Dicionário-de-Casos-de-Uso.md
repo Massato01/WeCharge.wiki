@@ -7,7 +7,7 @@
 ## Casos de Uso
 | Caso | Ator | Nome | Descrição |
 |------|------|------|-----------|
-| CSU 001 |Solicitante|Solicita um carregador|     |
+| CSU 001 |Solicitante|Solicita um carregador|Qualquer coisa aqui dentro|
 | CSU 002 |Solicitante|Determina um tempo que terá posse do carregador|     |
 | CSU 003 |Mutuante   |Aceita emprestar o carregador|     |
 | CSU 004 |Solicitante|Realiza o pagamento|     |
