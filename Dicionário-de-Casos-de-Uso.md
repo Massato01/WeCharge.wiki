@@ -1,8 +1,8 @@
 ## Atores
 | Ator | Descrição |
 |------------|-----------|
-| Solicitante | O Solicitante é um usuário que possui um celular Android/iOS com pouca bateria e necessita carrega-lo, porém não possui um carregador disponível. Ele pode solicitar um um carregador através do aplicativo WeCharge, com possibilidade de cancelamento e visualização do seu histórico de solicitações. Em cada etapa notificações serão enviadas para ambos os lados |
-| Mutuante | O Mutuante é um usuário que possui um carregador Android/iOS e deseja ganhar dinheiro ou ajudar os outros enquanto está em posse de seu carregador. Ele cria sua conta de Mutuante e é notificado quando há uma solicitação de empréstimo para seu tipo de carregador nas proximidades, com possibilidade de cancelamento e visualização do seu histórico de empréstimos. Em cada etapa notificações serão enviadas para ambos os lados |
+| Solicitante | ﾠO Solicitante é um usuário que possui um celular Android/iOS com pouca bateria e necessita carrega-lo, porém não possui um carregador disponível. Ele pode solicitar um um carregador através do aplicativo WeCharge, com possibilidade de cancelamento e visualização do seu histórico de solicitações. Em cada etapa notificações serão enviadas para ambos os lados |
+| Mutuante | ﾠO Mutuante é um usuário que possui um carregador Android/iOS e deseja ganhar dinheiro ou ajudar os outros enquanto está em posse de seu carregador. Ele cria sua conta de Mutuante e é notificado quando há uma solicitação de empréstimo para seu tipo de carregador nas proximidades, com possibilidade de cancelamento e visualização do seu histórico de empréstimos. Em cada etapa notificações serão enviadas para ambos os lados |
 
 ## Casos de Uso
 | Caso | Ator | Nome | Descrição |
