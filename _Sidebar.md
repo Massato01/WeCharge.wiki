@@ -2,7 +2,7 @@
 
 - 🏠 [Home](https://github.com/Massato01/ProjetoWeCharge/wiki)
 - 🦾 [Time](https://github.com/Massato01/ProjetoWeCharge/wiki/Time)
-- 🪪 [Sobre nós](https://github.com/Massato01/ProjetoWeCharge/wiki/Sobre-nós)
+- 🗃️ [Sobre nós](https://github.com/Massato01/ProjetoWeCharge/wiki/Sobre-nós)
 ***
 - 📋 [Lista de atividades](https://github.com/Massato01/ProjetoWeCharge/wiki/Atividades-de-neg%C3%B3cio)
 - ⚙️ [Diagrama](https://github.com/Massato01/ProjetoWeCharge/wiki/Fluxos)
@@ -11,3 +11,8 @@
 ***
 - 🗒️ [Casos de Uso](https://github.com/Massato01/WeCharge/wiki/Casos-de-Uso)
 - 📓 [Dicionário de Casos de Uso](https://github.com/Massato01/WeCharge/wiki/Dicionário-de-Casos-de-Uso)
+***
+- 📍 [Especificação CSU001 | Solicitante - Solicita um carregador](https://github.com/Massato01/WeCharge/wiki/)
+- 📍 [Especificação CSU006 | WeCharge - Providencia um local de encontro](https://github.com/Massato01/WeCharge/wiki/)
+- 📍 [Especificação CSU008 | Mutuante - Aciona o timer](https://github.com/Massato01/WeCharge/wiki/)
+***
