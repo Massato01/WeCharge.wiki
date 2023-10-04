@@ -12,7 +12,7 @@
 - 🗒️ [Casos de Uso](https://github.com/Massato01/WeCharge/wiki/Casos-de-Uso)
 - 📓 [Dicionário de Casos de Uso](https://github.com/Massato01/WeCharge/wiki/Dicionário-de-Casos-de-Uso)
 ***
-- 📍 [Especificação CSU 001 | Solicitante - Solicita um carregador](https://github.com/Massato01/WeCharge/wiki/CSU001)
-- 📍 [Especificação CSU 006 | WeCharge - Providencia um local de encontro](https://github.com/Massato01/WeCharge/wiki/CSU006)
-- 📍 [Especificação CSU 008 | Mutuante - Aciona o timer](https://github.com/Massato01/WeCharge/wiki/CSU008)
+- 📍 [Especificação CSU 001 | Solicitante - Solicita um carregador](https://github.com/Massato01/WeCharge/wiki/CSU-001)
+- 📍 [Especificação CSU 006 | WeCharge - Providencia um local de encontro](https://github.com/Massato01/WeCharge/wiki/CSU-006)
+- 📍 [Especificação CSU 008 | Mutuante - Aciona o timer](https://github.com/Massato01/WeCharge/wiki/CSU-008)
 ***
