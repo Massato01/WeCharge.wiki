@@ -10,7 +10,7 @@
 
 # Mutuante
 * Faz o cadastro na plataforma
-  * Informa dados pessoais, dados financeiros, tipo de carregador
+  * Informa dados pessoais, dados bancários, tipo de carregador
 * Recebe uma solicitação
 * Decide se aceita ou não
 * Vai até a localização do solicitante
