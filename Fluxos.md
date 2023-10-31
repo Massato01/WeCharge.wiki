@@ -1,17 +1,17 @@
 # Cadastro de solicitante
 O cliente cria sua conta no aplicativo
 
-![cadastro_cliente drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/8c799c89-c265-4651-a6c4-d8ddc909beab)
+![cadastro_solicitante](https://github.com/Massato01/WeCharge/assets/68063338/b591fa0e-6a63-44cf-9d09-4ad944cb5f7f)
 
 # Cadastro de mutuante
 O cliente deseja se tornar um mutuante
 
-![cadastro_mutuante drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/138cfcb5-31a0-4234-bd2a-ca62ac2c9f95)
+![cadastro_mutuante](https://github.com/Massato01/WeCharge/assets/68063338/f75157d2-e24e-43ab-9c0e-8d3464a57954)
 
 # Solicitação de carregador
 O cliente está com pouca bateria e precisa de um carregador
 
-![solicitacao drawio](https://github.com/Massato01/ProjetoWeCharge/assets/68063338/3882d963-c929-4314-8f7d-2ee8cc84379b)
+![solicitacao](https://github.com/Massato01/WeCharge/assets/68063338/d0bb4a56-acd4-42a0-9848-4382011964ad)
 
 # Empréstimo de carregador
 O solicitante e o mutuante se encontram
