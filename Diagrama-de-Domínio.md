@@ -25,3 +25,5 @@ E| -
 F| -
 G| -
 H| -
+
+# EU TENHO Q DORMIR NESSA DESGRAÇA
