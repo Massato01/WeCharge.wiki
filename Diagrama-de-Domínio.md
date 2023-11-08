@@ -27,3 +27,15 @@ G| -
 H| -
 
 # EU TENHO Q DORMIR NESSA DESGRAÇA
+Atributos | Descrição
+-- | --
+A| -
+B| -
+C| -
+
+# BOA NOITE
+Atributos | Descrição
+-- | --
+A| -
+B| -
+C| -
