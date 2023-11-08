@@ -92,6 +92,6 @@ ID_Local | Identificador do local
 ID_Empréstimo | Identificador do empréstimo
 Data | Data atual
 Hora | Hora atual
-Avaliação do Solicitante | Localização do Solicitante referente ao comportamento do Mutuante e serviços da WeCharge
-Avaliação do Mutuante | Localização do Mutuante referente ao comportamento do Solicitante e serviços da WeCharge
+Avaliação do Solicitante | Aavaliação do Solicitante referente ao comportamento do Mutuante e serviços da WeCharge
+Avaliação do Mutuante | Aavaliação do Mutuante referente ao comportamento do Solicitante e serviços da WeCharge
 Localização mais próxima | Localização mais próxima entre a Localização_Solicitante e Localização_Mutuante
