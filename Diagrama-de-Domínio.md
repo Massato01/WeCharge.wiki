@@ -1,1 +1,1 @@
-Diagrama de Domínio
+![DiagramaDominio](https://github.com/Massato01/WeCharge/assets/68063338/6a292511-018f-4801-af93-39dfadaee1bd)
