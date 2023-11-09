@@ -42,7 +42,6 @@ Localização_Mutuante | Localização atual do Mutuante
 ### Mutuante
 Atributos | Descrição
 -- | --
-ID_Mutuante | Identificador do Mutuante
 Nome | Nome do Mutuante
 Senha | Senha da conta do Mutuante
 Telefone | Telefone do Mutuante
