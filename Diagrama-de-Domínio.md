@@ -4,8 +4,6 @@
 ### Solicitação
 Atributos | Descrição
 -- | --
-ID_Solicitação | Identificador da solicitação
-ID_Solicitante | Identificador do Solicitante
 Status | Estado da solicitação: Aceita, Pendente ou Cancelada
 Data | Data atual
 Hora | Hora atual
@@ -16,8 +14,6 @@ Localização_Solicitante | Localização atual do Solicitante
 ### Pagamento
 Atributos | Descrição
 -- | --
-ID_Pagamento | Identificador do pagamento
-ID_Solicitação | Identificador da solicitação
 Status | Estado do pagamento: Aprovada, Reprovada ou Cancelada
 Data | Data atual
 Hora | Hora atual
@@ -27,7 +23,6 @@ Valor | Valor que o Solicitante deve pagar, referente ao Tempo de empréstimo
 ### Solicitante
 Atributos | Descrição
 -- | --
-ID_Solicitante | Identificador do Solicitante
 Nome | Nome do Solicitante
 Senha | Senha da conta do Solicitante
 Telefone | Telefone do Solicitante
@@ -37,9 +32,6 @@ Localização_Solicitante | Localização atual do Solicitante
 ### Empréstimo
 Atributos | Descrição
 -- | --
-ID_Empréstimo | Identificador do empréstimo
-ID_Solicitação | Identificador da solicitação
-ID_Mutuante | Identificador do Mutuante
 Status | Estado do empréstimo: Aprovado, Em decorrência ou Cancelada
 Data | Data atual
 Hora | Hora atual
@@ -62,9 +54,6 @@ Conta bancária | Agência e Conta do Mutuante
 ### Recebimento
 Atributos | Descrição
 -- | --
-ID_Mutuante | Identificador do Mutuante
-ID_Pagamento | Identificador do pagamento
-ID_Solicitação | Identificador da solicitação
 Status | Estado do pagamento: Aprovada, Reprovada ou Cancelada
 Data | Data atual
 Hora | Hora atual
@@ -74,22 +63,26 @@ Conta bancária | Agência e Conta do Mutuante
 ### Local de Encontro
 Atributos | Descrição
 -- | --
-ID_Local | Identificador do local
-ID_Empréstimo | Identificador do empréstimo
 Status | Estado do empréstimo: Se encontraram, Não se encontraram, Cancelado
 Data | Data atual
 Hora | Hora atual
 Localização mais próxima | Localização mais próxima entre a Localização_Solicitante e Localização_Mutuante
 Tempo de empréstimo | Tempo que o Solicitante registrou para ter posse do carregador
+
+### WeCharge
+Atributos | Descrição
+-- | --
+Sistema | Plataforma que gerencia entre Solicitante e Mutuante
+Gateway de pagamento | Supervisão do Pagamento e Recebimento
+Disponibilidade dos Mutuantes | Verificação da atual situação de prestação de serviço do Mutuante
 Localização_Solicitante | Localização atual do Solicitante
 Localização_Mutuante | Localização atual do Mutuante
+Avaliação do Solicitante | Aavaliação do Solicitante referente ao comportamento do Mutuante e serviços da WeCharge
+Avaliação do Mutuante | Aavaliação do Mutuante referente ao comportamento do Solicitante e serviços da WeCharge
 
 ### Avaliação
 Atributos | Descrição
 -- | --
-ID_Avaliação | Identificador da avaliação
-ID_Local | Identificador do local
-ID_Empréstimo | Identificador do empréstimo
 Data | Data atual
 Hora | Hora atual
 Avaliação do Solicitante | Aavaliação do Solicitante referente ao comportamento do Mutuante e serviços da WeCharge
