@@ -72,7 +72,7 @@ Tempo de empréstimo | Tempo que o Solicitante registrou para ter posse do carre
 Atributos | Descrição
 -- | --
 Sistema | Plataforma que gerencia entre Solicitante e Mutuante
-Gateway de pagamento | Supervisão do Pagamento e Recebimento
+Gateway de pagamento | Supervisão do Recebimento ao Mutuante
 Disponibilidade dos Mutuantes | Verificação da atual situação de prestação de serviço do Mutuante
 Localização_Solicitante | Localização atual do Solicitante
 Localização_Mutuante | Localização atual do Mutuante
