@@ -17,3 +17,5 @@
 - 📍 [Especificação CSU 010 | WeCharge - Providencia um local de encontro](https://github.com/Massato01/WeCharge/wiki/CSU-010)
 ***
 - 🎲 [Diagrama de Domínio](https://github.com/Massato01/WeCharge/wiki/Diagrama-de-Dom%C3%ADnio)
+***
+- 🛠 [Sequência dos Casos de Uso](https://github.com/Massato01/WeCharge/wiki/Sequ%C3%AAncia-dos-Casos-de-Uso)
