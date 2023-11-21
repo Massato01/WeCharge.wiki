@@ -1,4 +1,4 @@
-| <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/team/japones.jpeg" width="250" height="250"> | <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/team/suquinho.jpeg" width="250" height="250"> |<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/team/paje.jpeg" width="250" height="250">|
+| <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/team/japones.jpeg" width="250" height="250"> | <img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/team/suquinho.jpg" width="250" height="250"> |<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/team/paje.jpeg" width="250" height="250">|
 |--------------|-------|-------|
 | Carlos Massato Horibe Chinen | Gabriel Nunes Missima | Matheus T. da Silva Arcanjo |
 | 22.221.010-6 | 22.221.040-3 | 22.221.020-5 |
