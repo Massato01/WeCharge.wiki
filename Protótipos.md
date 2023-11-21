@@ -1,7 +1,6 @@
 ### Solicitação
 ***
-<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Carlos-8.png" width="150" height="240">
-
+fdasfsdafsddfasa
 
 ### Empréstimo
 ***
@@ -9,4 +8,7 @@
 
 ### Cancelamento
 ***
-<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/assets/prototipes/Gabriel-10.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/solicita-cancelamento.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/motivo-cancelamento.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/cancelamento-aprovado.png" width="150" height="240">
+<img src="https://github.com/Massato01/ProjetoWeCharge/blob/main/cancelamento-recusado.png" width="150" height="240">
