@@ -15,7 +15,7 @@
 - 📍 [Especificação CSU 001 | Solicitante - Solicitar um carregador](https://github.com/Massato01/WeCharge/wiki/CSU-001)
 - 📍 [Especificação CSU 002 | Mutuante - Emprestar o carregador](https://github.com/Massato01/WeCharge/wiki/CSU-002)
 - 📍 [Especificação CSU 003 | Mutuante - Acionar o timer](https://github.com/Massato01/WeCharge/wiki/CSU-003)
-- 📍 [Especificação CSU 004 | Solicitante - Recarregar o aparelho](https://github.com/Massato01/WeCharge/wiki/CSU-004)
+- 📍 [Especificação CSU 004 | Solicitante - Recarregar o dispositivo](https://github.com/Massato01/WeCharge/wiki/CSU-004)
 ***
 - 🎲 [Diagrama de Domínio](https://github.com/Massato01/WeCharge/wiki/Diagrama-de-Dom%C3%ADnio)
 ***
