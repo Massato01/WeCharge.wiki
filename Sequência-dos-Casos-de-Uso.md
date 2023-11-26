@@ -5,7 +5,7 @@
 
 ## CSU 002
 ***
-![Sequencia dos Casos de Uso pt2](https://github.com/Massato01/WeCharge/assets/68063338/03cdb084-0407-4cb8-b1c8-af91fd9bc14c)
+![Sequencia dos Casos de Uso pt2](https://github.com/Massato01/WeCharge/assets/68063338/a9e8a5a4-296d-4d34-a08a-41a2d3a7a113)
 
 ## CSU 003
 ***
