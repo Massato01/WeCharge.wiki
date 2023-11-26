@@ -1,4 +1,4 @@
-![DiagramaDominio](https://github.com/Massato01/WeCharge/blob/main/assets/diagram/diagrama_dominio.drawio.png)
+![diagrama_dominio drawio](https://github.com/Massato01/WeCharge/assets/68063338/e8c3b651-1ac6-4d22-89da-a6527bbfaa80)
 
 ## Dicionário de Domínio
 ### Solicitação
