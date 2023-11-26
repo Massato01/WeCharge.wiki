@@ -9,5 +9,5 @@
 |------|------|------|-----------|
 | CSU 001 | Solicitante | Solicitar um carregador | O Solicitante faz o pede um carregador de um modelo específico, determina um tempo para que tenha posse do carregador e realiza o pagamento pelo tempo pedido |
 | CSU 002 | Mutuante | Emprestar o carregador | O Mutuante é notificado se tiver em posse o carregador específico e avalia se emprestará o carregador, caso afirmativo recebera seu pagamento |
-| CSU 003 | Mutuante | Aciona o timer | O Mutuante aciona o timer, função que será liberada quando ambos chegarem ao local destinado |
-| CSU 004 | Solicitante | Utiliza o carregador até o final do timer | O Solicitante fica com a posse do carregador até o timer acabar, ao fim tanto Solicitante quanto Mutuante avaliarão o serviço |
+| CSU 003 | Mutuante | Acionar o timer | O Mutuante aciona o timer, função que será liberada quando ambos chegarem ao local destinado |
+| CSU 004 | Solicitante | Recarregar o aparelho | O Solicitante fica com a posse do carregador até o timer acabar, ao fim tanto Solicitante quanto Mutuante avaliarão o serviço |
