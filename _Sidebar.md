@@ -5,7 +5,7 @@
 - 🗃️ [Sobre nós](https://github.com/Massato01/ProjetoWeCharge/wiki/Sobre-nós)
 ***
 - 📋 [Lista de atividades](https://github.com/Massato01/ProjetoWeCharge/wiki/Atividades-de-neg%C3%B3cio)
-- ⚙️ [Diagrama](https://github.com/Massato01/ProjetoWeCharge/wiki/Fluxos)
+- ⚙️ [Diagrama de Atividades](https://github.com/Massato01/ProjetoWeCharge/wiki/Fluxos)
 ***
 - 📱 [Protótipos](https://github.com/Massato01/ProjetoWeCharge/wiki/Protótipos)
 ***
